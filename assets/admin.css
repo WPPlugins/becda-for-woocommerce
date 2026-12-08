@@ -1,0 +1,26 @@
+/* Becda for WooCommerce admin styles. */
+.becda-wc-card { border-left: 4px solid #996800; background: #fcf9e8; padding: 8px 10px; margin: 4px 0 8px; }
+.becda-wc-card.becda-wc-sure { border-left-color: #00a32a; background: #edfaef; }
+.becda-wc-label { font-size: 11px; text-transform: uppercase; color: #50575e; }
+.becda-wc-cat { font-size: 14px; font-weight: 600; margin: 2px 0 6px; }
+.becda-wc-conf { font-size: 12px; }
+.becda-wc-meter { height: 6px; background: #dcdcde; border-radius: 3px; margin: 4px 0 6px; overflow: hidden; }
+.becda-wc-meter span { display: block; height: 100%; background: #996800; }
+.becda-wc-sure .becda-wc-meter span { background: #00a32a; }
+.becda-wc-reason { font-size: 12px; color: #50575e; margin: 4px 0 0; }
+.becda-wc-warn { color: #8a2424; font-size: 12px; }
+.becda-wc-note { font-size: 12px; color: #00701d; }
+.becda-wc-picked { background: #edfaef; }
+.becda-wc-tag { background: #00a32a; color: #fff; border-radius: 3px; font-size: 10px; padding: 0 4px; }
+.becda-wc-sync { font-size: 12px; }
+.becda-wc-cell { font-size: 12px; line-height: 1.4; }
+.becda-wc-cell.becda-wc-sure strong { color: #00701d; }
+.becda-wc-cell.becda-wc-check strong { color: #996800; }
+.becda-wc-pct { color: #50575e; }
+.becda-wc-route, .becda-wc-reason { color: #646970; }
+.becda-wc-match { color: #00701d; }
+tr.becda-wc-row-sure { box-shadow: inset 4px 0 0 #00a32a; }
+.column-becda { width: 16%; }
+.becda-wc-settings .becda-wc-inline { display: inline-block; margin-right: 8px; }
+.becda-wc-settings .becda-wc-preview { background: #f6f7f7; border: 1px solid #dcdcde; padding: 10px; max-width: 720px; overflow: auto; }
+.becda-wc-settings .becda-wc-disclosure { max-width: 900px; }
